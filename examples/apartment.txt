@@ -1,0 +1,22 @@
+# Two-room apartment. All values in millimetres.
+# room NAME x y width depth      (inner face of the walls)
+# door/window ROOM side offset width   (offset from the left or bottom corner)
+title "Two-room apartment"
+wall 200
+
+room Living   0    0    4500 4200
+room Bedroom  4700 0    3500 4200
+room Kitchen  0    4400 2800 2600
+room Hall     3000 4400 2600 2600
+room Bathroom 5800 4400 2400 2600
+
+door Hall north 800 900
+door Living north 3300 900
+door Hall west 300 800
+door Bathroom west 300 700
+door Bedroom west 2800 800
+
+window Living south 1200 2000
+window Bedroom south 900 1600
+window Kitchen north 700 1200
+window Bathroom north 900 600
